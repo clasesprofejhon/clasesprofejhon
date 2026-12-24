@@ -6,8 +6,9 @@ Desarrollo web con JavaScript y docencia en software.
 ## Tecnologías
 React · Vite · Tailwind CSS · Node.js · Express · MySQL · Java · Git
 
-## Proyecto
+## Proyectos
 - [Biblioteca](https://github.com/clasesprofejhon/biblioteca): gestión de libros, autores, categorías, socios y préstamos.
+- [SportStore](https://github.com/clasesprofejhon/sportstore): tienda deportiva con catálogo, carrito y pedidos (React, Express y MySQL).
 
 ## Contacto
 
