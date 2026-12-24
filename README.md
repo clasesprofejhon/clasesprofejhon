@@ -1,16 +1,14 @@
-## Hi there 👋
+# Jhon Edison Nuñez Garzon
 
-<!--
-**clasesprofejhon/clasesprofejhon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero de Sistemas y Especialista en Desarrollo de Software.
+Desarrollo web con JavaScript y docencia en software.
 
-Here are some ideas to get you started:
+## Tecnologías
+React · Vite · Tailwind CSS · Node.js · Express · MySQL · Java · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyecto
+- [Biblioteca](https://github.com/clasesprofejhon/biblioteca): gestión de libros, autores, categorías, socios y préstamos.
+
+## Contacto
+
+clasesprofejhon@gmail.com · [LinkedIn](https://www.linkedin.com/in/jhon-nunez-garzon)
